@@ -1,10 +1,10 @@
 # Automatically maintained by .github/workflows/scrape-scholar.yml.
 # Keys are Google Scholar citation_for_view IDs.
 # Hand edits here will be overwritten on the next scrape.
-updated: 2026-12-06
+updated: 2026-12-07
 entries:
   "2osOgNQ5qMEC":
-    cites: 631
+    cites: 632
     title: "Data-driven artificial intelligence in education: A comprehensive review"
   "qjMakFHDy7sC":
     cites: 352
@@ -16,7 +16,7 @@ entries:
     cites: 96
     title: "A bibliometric analysis of publications in computer networking research"
   "5nxA0vEk-isC":
-    cites: 43
+    cites: 44
     title: "A deep dive into COVID-19-related messages on WhatsApp in Pakistan"
   "LkGwnXOMwfcC":
     cites: 37
@@ -25,7 +25,7 @@ entries:
     cites: 30
     title: "Characterising the IETF through the lens of RFC deployment"
   "4TOpqqG69KYC":
-    cites: 23
+    cites: 28
     title: "IslamicLegalBench: Evaluating LLMs knowledge and reasoning of Islamic law across 1,200 yea"
   "Tyk-4Ss8FVUC":
     cites: 18
