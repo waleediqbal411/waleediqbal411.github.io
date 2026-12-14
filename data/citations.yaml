@@ -1,7 +1,7 @@
 # Automatically maintained by .github/workflows/scrape-scholar.yml.
 # Keys are Google Scholar citation_for_view IDs.
 # Hand edits here will be overwritten on the next scrape.
-updated: 2026-12-13
+updated: 2026-12-14
 entries:
   "2osOgNQ5qMEC":
     cites: 635
@@ -21,12 +21,12 @@ entries:
   "LkGwnXOMwfcC":
     cites: 37
     title: "A first look at COVID-19 messages on WhatsApp in Pakistan"
+  "4TOpqqG69KYC":
+    cites: 30
+    title: "IslamicLegalBench: Evaluating LLMs knowledge and reasoning of Islamic law across 1,200 yea"
   "UebtZRa9Y70C":
     cites: 30
     title: "Characterising the IETF through the lens of RFC deployment"
-  "4TOpqqG69KYC":
-    cites: 29
-    title: "IslamicLegalBench: Evaluating LLMs knowledge and reasoning of Islamic law across 1,200 yea"
   "Tyk-4Ss8FVUC":
     cites: 18
     title: "Lady and the tramp nextdoor: Online manifestations of real-world inequalities in the nextd"
@@ -45,6 +45,12 @@ entries:
   "MXK_kJrjxJIC":
     cites: 1
     title: "Bridging Educational Gaps through Volunteers; Implementation, Problems and Their Solutions"
+  "9ZlFYXVOiuMC":
+    cites: 0
+    title: "Učinci folijarne primjene salicilne kiseline na rast, prinos i fiziološke odgovore pšenice"
+  "mVmsd5A6BfQC":
+    cites: 0
+    title: "Irrigation-dependent effects of foliar salicylic acid on wheat growth, yield and physiolog"
   "Wp0gIr-vW9MC":
     cites: 0
     title: "Legume Mulch and Integrated Nitrogen Improve Maize Yield and Soil Fertility, While Seed Mo"
