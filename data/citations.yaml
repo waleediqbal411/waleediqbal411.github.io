@@ -1,7 +1,7 @@
 # Automatically maintained by .github/workflows/scrape-scholar.yml.
 # Keys are Google Scholar citation_for_view IDs.
 # Hand edits here will be overwritten on the next scrape.
-updated: 2026-12-14
+updated: 2026-12-15
 entries:
   "2osOgNQ5qMEC":
     cites: 635
@@ -45,15 +45,6 @@ entries:
   "MXK_kJrjxJIC":
     cites: 1
     title: "Bridging Educational Gaps through Volunteers; Implementation, Problems and Their Solutions"
-  "9ZlFYXVOiuMC":
-    cites: 0
-    title: "Učinci folijarne primjene salicilne kiseline na rast, prinos i fiziološke odgovore pšenice"
-  "mVmsd5A6BfQC":
-    cites: 0
-    title: "Irrigation-dependent effects of foliar salicylic acid on wheat growth, yield and physiolog"
-  "Wp0gIr-vW9MC":
-    cites: 0
-    title: "Legume Mulch and Integrated Nitrogen Improve Maize Yield and Soil Fertility, While Seed Mo"
   "4DMP91E08xMC":
     cites: 0
     title: "Generative AI Governance in Education: A Scoping Review of Principles, Mechanisms, and Ris"
