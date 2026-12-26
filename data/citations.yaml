@@ -1,16 +1,16 @@
 # Automatically maintained by .github/workflows/scrape-scholar.yml.
 # Keys are Google Scholar citation_for_view IDs.
 # Hand edits here will be overwritten on the next scrape.
-updated: 2026-12-25
+updated: 2026-12-26
 entries:
   "2osOgNQ5qMEC":
-    cites: 639
+    cites: 640
     title: "Data-driven artificial intelligence in education: A comprehensive review"
   "qjMakFHDy7sC":
     cites: 356
     title: "Leveraging data science to combat COVID-19: A comprehensive review"
   "8k81kl-MbHgC":
-    cites: 99
+    cites: 101
     title: "Securing machine learning in the cloud: A systematic review of cloud machine learning secu"
   "d1gkVwhDpl0C":
     cites: 97
